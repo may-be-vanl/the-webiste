@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Revans Flash Studio: Jasa Pembuatan Website</title>
+<meta name="claude:search" content="Situs bisnis jasa pembuatan website untuk usaha kecil milik Revans, berbahasa Indonesia. Tampilan malam biru tua dengan garis kilat kuning, terinspirasi tema serba cepat. Ada daftar layanan, tahapan kerja, kalkulator harga yang mengirim pesan ke WhatsApp, dan tanya jawab. Mirip situs agensi web atau freelancer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F6FB;--ink:#0B1B33;--mute:#4D5B77;--flash:#F5B800;--flash-ink:#0B1B33;--blue:#1F6FD1;--panel:#FFFFFF;--line:#CBD3E3;--nav:rgba(244,246,251,.9);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1B33;--ink:#F1F4FA;--mute:#A9B6D0;--blue:#5FA2F0;--panel:#12284A;--line:#25406B;--nav:rgba(11,27,51,.9)}}
+:root[data-theme="dark"]{--bg:#0B1B33;--ink:#F1F4FA;--mute:#A9B6D0;--blue:#5FA2F0;--panel:#12284A;--line:#25406B;--nav:rgba(11,27,51,.9)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(4.5rem + env(safe-area-inset-top,0px));color-scheme:light dark}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Karla,"Helvetica Neue",Arial,sans-serif;font-size:1.0625rem;line-height:1.65}
+h1,h2,h3,.brand,.btn{font-family:Unbounded,"Arial Black",Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--flash);outline-offset:3px}
+
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--nav);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:3.75rem}
+.brand{font-weight:800;font-size:.95rem;text-decoration:none;letter-spacing:-.01em}
+.brand span{color:var(--flash)}
+nav{display:flex;gap:1.25rem;font-weight:500}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+@media (max-width:40rem){nav a:not(.cta-link){display:none}}
+
+.hero{position:relative;overflow:hidden;padding:5rem 0 4.5rem}
+.hero h1{font-size:clamp(2.4rem,8.5vw,5.4rem);line-height:1.02;font-weight:800;letter-spacing:-.045em;margin:0 0 1.5rem;max-width:14ch}
+.hero p.lead{font-size:1.2rem;max-width:34rem;color:var(--mute);margin:0 0 2rem}
+.where{display:inline-block;background:var(--flash);color:var(--flash-ink);font-weight:700;padding:.3rem .8rem;border-radius:.25rem;margin:0 0 1.5rem}
+.streak{position:absolute;left:-10%;right:-10%;top:58%;height:6px;background:linear-gradient(90deg,transparent,var(--flash) 35%,var(--flash) 65%,transparent);transform:rotate(-7deg);opacity:.9;pointer-events:none}
+.streak::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#fff,transparent);width:18%;animation:dash 3.6s ease-in-out infinite}
+@keyframes dash{0%{transform:translateX(-120%)}60%,100%{transform:translateX(620%)}}
+@media (prefers-reduced-motion:reduce){.streak::after{animation:none;display:none}html{scroll-behavior:auto}}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;position:relative}
+.btn{display:inline-block;text-decoration:none;font-weight:800;font-size:.85rem;padding:.95rem 1.5rem;border-radius:.3rem;border:2px solid var(--ink);cursor:pointer}
+.btn.primary{background:var(--flash);color:var(--flash-ink);border-color:var(--flash)}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+
+section.block{padding:4rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.5rem,4.5vw,2.3rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0 0 .75rem}
+.sub{color:var(--mute);max-width:36rem;margin:0 0 2.25rem}
+
+.svc{border-left:4px solid var(--flash);padding:.25rem 0 .25rem 1.25rem;margin-bottom:1.75rem;max-width:44rem}
+.svc h3{font-size:1.05rem;margin:0 0 .3rem}
+.svc p{margin:0;color:var(--mute)}
+
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:0;max-width:44rem}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+ol.steps li::before{content:counter(s);font-family:Unbounded,sans-serif;font-weight:800;font-size:1.6rem;color:var(--blue)}
+ol.steps b{display:block}
+ol.steps span{color:var(--mute)}
+
+.calc{display:grid;grid-template-columns:1.15fr .85fr;gap:1.5rem;align-items:start}
+@media (max-width:48rem){.calc{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:1.5rem}
+.field{margin-bottom:1.25rem}
+.field>label,.field>legend{display:block;font-weight:700;margin-bottom:.4rem;padding:0}
+fieldset.field{border:0;margin:0 0 1.25rem;padding:0}
+select{width:100%;font:inherit;padding:.7rem .8rem;border-radius:.3rem;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.chk{display:flex;gap:.6rem;align-items:flex-start;padding:.45rem 0}
+.chk input{margin-top:.4rem;width:1.1rem;height:1.1rem;accent-color:var(--blue)}
+.chk small{color:var(--mute);display:block}
+.total{position:sticky;top:5rem}
+.total .price{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(1.9rem,6vw,2.6rem);letter-spacing:-.04em;margin:.2rem 0 .75rem}
+.total ul{list-style:none;margin:0 0 1.25rem;padding:0;color:var(--mute);font-size:.95rem}
+.total li{display:flex;justify-content:space-between;gap:1rem;padding:.25rem 0;border-bottom:1px dashed var(--line)}
+.note{font-size:.88rem;color:var(--mute);margin:.9rem 0 0}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+@media (max-width:48rem){.about{grid-template-columns:1fr}}
+.facts{margin:0;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.facts dt{font-weight:700}.facts dd{margin:0;color:var(--mute);text-align:right}
+
+details{border-bottom:1px solid var(--line);max-width:44rem}
+summary{cursor:pointer;font-weight:700;padding:1rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:Unbounded,sans-serif;color:var(--blue)}
+details[open] summary::after{content:"\2212"}
+details p{margin:0 0 1rem;color:var(--mute)}
+
+.final{text-align:center;padding:5rem 0}
+.final h2{max-width:20ch;margin:0 auto 1rem}
+.final .sub{margin:0 auto 2rem}
+footer{border-top:1px solid var(--line);padding:1.75rem 0 2.5rem;color:var(--mute);font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="#atas">Revans <span>Flash</span> Studio</a>
+<nav aria-label="Navigasi utama">
+<a href="#layanan">Layanan</a><a href="#proses">Cara kerja</a><a href="#harga">Harga</a><a href="#tentang">Tentang</a><a class="cta-link" href="#harga"><strong>Hitung harga</strong></a>
+</nav>
+</div>
+</header>
+
+<main id="atas">
+<section class="hero">
+<div class="streak" aria-hidden="true"></div>
+<div class="wrap">
+<p class="where">Jasa pembuatan website dari Karangsembung, Jawa Barat</p>
+<h1>Website jadi secepat kilat.</h1>
+<p class="lead">Saya Revans. Saya membuat website yang rapi di HP, cepat dibuka, dan siap menerima pesanan lewat WhatsApp, khusus untuk usaha kecil seperti warung, laundry, bengkel, dan toko kue.</p>
+<div class="cta-row">
+<a class="btn primary" href="#harga">Hitung harga websitemu</a>
+<a class="btn ghost" id="waTop" href="#" rel="noopener">Chat WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section class="block" id="layanan">
+<div class="wrap">
+<h2>Tiga jenis website, satu tujuan: pelanggan mudah menghubungimu</h2>
+<p class="sub">Semua dibuat ringan, aman dibuka di HP murah, dan bisa diubah kapan saja.</p>
+<div class="svc"><h3>Halaman usaha</h3><p>Satu halaman berisi nama usaha, foto, harga, jam buka, peta, dan tombol pesan. Cocok untuk usaha yang baru mulai.</p></div>
+<div class="svc"><h3>Katalog dan menu online</h3><p>Daftar produk atau menu dengan foto. Pelanggan memilih, lalu pesanan terkirim ke WhatsApp-mu lengkap dengan rinciannya.</p></div>
+<div class="svc"><h3>Profil dan portofolio</h3><p>Untuk fotografer, penjahit, tukang, guru les, atau freelancer yang butuh tempat memamerkan hasil kerja.</p></div>
+</div>
+</section>
+
+<section class="block" id="proses">
+<div class="wrap">
+<h2>Dari ngobrol sampai online dalam beberapa hari</h2>
+<p class="sub">Kamu tidak perlu paham teknis. Cukup siapkan foto dan informasi usahamu.</p>
+<ol class="steps">
+<li><div><b>Ceritakan usahamu</b><span>Kirim nama usaha, produk, harga, dan nomor WhatsApp lewat chat.</span></div></li>
+<li><div><b>Saya buat contoh tampilan</b><span>Kamu lihat hasilnya di HP sebelum memutuskan.</span></div></li>
+<li><div><b>Revisi sampai cocok</b><span>Ganti warna, kata-kata, atau foto sesuai keinginanmu.</span></div></li>
+<li><div><b>Online dan siap dibagikan</b><span>Saya pasang websitenya dan kirim link yang bisa dibagikan ke pelanggan.</span></div></li>
+</ol>
+</div>
+</section>
+
+<section class="block" id="harga">
+<div class="wrap">
+<h2>Hitung sendiri biayanya</h2>
+<p class="sub">Atur pilihan di bawah. Harga berubah langsung, dan hasilnya bisa dikirim ke WhatsApp untuk didiskusikan.</p>
+<div class="calc">
+<div class="panel">
+<div class="field">
+<label for="bagian">Jumlah bagian di halaman</label>
+<select id="bagian">
+<option value="1">1 bagian (profil singkat dan kontak)</option>
+<option value="2">2 bagian</option>
+<option value="3" selected>3 bagian (profil, produk, kontak)</option>
+<option value="4">4 bagian</option>
+<option value="5">5 bagian</option>
+<option value="6">6 bagian</option>
+</select>
+</div>
+<fieldset class="field">
+<legend>Tambahan</legend>
+<label class="chk"><input type="checkbox" data-name="Peta dan jam buka" data-price="30000"><span>Peta dan jam buka<small>+ Rp30.000</small></span></label>
+<label class="chk"><input type="checkbox" data-name="Galeri foto" data-price="50000"><span>Galeri foto<small>+ Rp50.000</small></span></label>
+<label class="chk"><input type="checkbox" data-name="Pesan otomatis ke WhatsApp dari daftar produk" data-price="80000"><span>Pesan otomatis ke WhatsApp dari daftar produk<small>+ Rp80.000</small></span></label>
+<label class="chk"><input type="checkbox" data-name="Pemasangan domain .com milik klien" data-price="100000"><span>Pemasangan domain .com<small>+ Rp100.000, domain dibeli oleh pemilik usaha</small></span></label>
+<label class="chk"><input type="checkbox" data-name="Paket revisi tambahan" data-price="30000"><span>Paket revisi tambahan<small>+ Rp30.000</small></span></label>
+</fieldset>
+</div>
+<aside class="panel total" aria-live="polite">
+<div>Perkiraan total</div>
+<div class="price" id="total">Rp0</div>
+<ul id="rincian"></ul>
+<a class="btn primary" id="waKirim" href="#" rel="noopener">Kirim ke WhatsApp</a>
+<p class="note">Ini harga awal contoh. Harga akhir kita sepakati lewat chat sebelum pengerjaan dimulai.</p>
+</aside>
+</div>
+</div>
+</section>
+
+<section class="block" id="tentang">
+<div class="wrap about">
+<div>
+<h2>Di balik Flash Studio</h2>
+<p>Saya Revans. Di luar layar saya bermain basket dan berenang. Dua olahraga itu mengajarkan hal yang sama dengan membuat website: latihan yang konsisten, kerja sama dengan orang lain, dan menyelesaikan tugas tepat waktu.</p>
+<p>Karena itu saya menjaga janji: kabar jelas di setiap tahap, hasil dicek sebelum diserahkan, dan harga disepakati di awal.</p>
+</div>
+<dl class="facts">
+<div><dt>Nama</dt><dd>Revans</dd></div>
+<div><dt>Lokasi</dt><dd>Karangsembung, Jawa Barat</dd></div>
+<div><dt>Hobi</dt><dd>Basket dan berenang</dd></div>
+<div><dt>Layanan</dt><dd>Pembuatan website usaha</dd></div>
+</dl>
+</div>
+</section>
+
+<section class="block" id="tanya">
+<div class="wrap">
+<h2>Pertanyaan yang sering muncul</h2>
+<p class="sub">Belum menemukan jawabannya? Tanyakan langsung lewat WhatsApp.</p>
+<details><summary>Apakah saya harus punya domain dulu?</summary><p>Tidak. Kita bisa mulai dengan alamat gratis, lalu pasang domain .com kapan pun kamu siap.</p></details>
+<details><summary>Berapa lama pengerjaannya?</summary><p>Halaman sederhana biasanya selesai dalam 2 sampai 4 hari setelah semua foto dan informasi lengkap.</p></details>
+<details><summary>Bisa diubah setelah selesai?</summary><p>Bisa. Perubahan kecil seperti harga, foto, atau jam buka dikerjakan dengan biaya kecil.</p></details>
+<details><summary>Apakah website terbuka lancar di HP?</summary><p>Ya. Semua halaman dibuat dari ukuran HP dulu, lalu menyesuaikan layar yang lebih besar.</p></details>
+</div>
+</section>
+
+<section class="block final">
+<div class="wrap">
+<h2>Siap membuat usahamu mudah ditemukan?</h2>
+<p class="sub">Ceritakan usahamu, saya kirim gambaran tampilan dan harga awalnya.</p>
+<a class="btn primary" id="waAkhir" href="#" rel="noopener">Mulai chat di WhatsApp</a>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">Revans Flash Studio. Dibuat sendiri oleh Revans.</div></footer>
+
+<script>
+(function(){
+  // Ganti nomor ini dengan nomor WhatsApp asli, format 62 tanpa 0 di depan.
+  var WA = "6285654496185";
+  var BASE = 100000, PER_BAGIAN = 40000;
+  var fmt = function(n){ return "Rp" + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, "."); };
+  var sel = document.getElementById("bagian");
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("input[type=checkbox][data-price]"));
+  var out = document.getElementById("total");
+  var list = document.getElementById("rincian");
+  var kirim = document.getElementById("waKirim");
+
+  function link(text){ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(text); }
+  function hitung(){
+    var n = parseInt(sel.value, 10) || 1;
+    var rows = [["Halaman dasar (1 bagian)", BASE]];
+    if (n > 1) rows.push([(n - 1) + " bagian tambahan", (n - 1) * PER_BAGIAN]);
+    boxes.forEach(function(b){ if (b.checked) rows.push([b.getAttribute("data-name"), parseInt(b.getAttribute("data-price"), 10)]); });
+    var total = rows.reduce(function(s, r){ return s + r[1]; }, 0);
+    out.textContent = fmt(total);
+    list.innerHTML = "";
+    rows.forEach(function(r){
+      var li = document.createElement("li");
+      var a = document.createElement("span"); a.textContent = r[0];
+      var b = document.createElement("span"); b.textContent = fmt(r[1]);
+      li.appendChild(a); li.appendChild(b); list.appendChild(li);
+    });
+    var teks = "Halo Revans, saya ingin membuat website.\n" +
+      rows.map(function(r){ return "- " + r[0] + ": " + fmt(r[1]); }).join("\n") +
+      "\nPerkiraan total: " + fmt(total);
+    kirim.href = link(teks);
+  }
+  sel.addEventListener("change", hitung);
+  boxes.forEach(function(b){ b.addEventListener("change", hitung); });
+  hitung();
+
+  var salam = "Halo Revans, saya tertarik dengan jasa pembuatan website.";
+  ["waTop", "waAkhir"].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.href = link(salam);
+  });
+})();
+</script>
+</body>
+</html>
